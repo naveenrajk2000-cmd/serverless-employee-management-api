@@ -36,3 +36,13 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+#Project-specific exclusions
+.idea/
+target/
+.terraform/
+*.tfstate
+*.tfstate.*
+
+#Maven Shade Plugin generated file
+dependency-reduced-pom.xml
